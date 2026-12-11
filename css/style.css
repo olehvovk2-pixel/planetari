@@ -56,3 +56,28 @@ body{
     color: white;
     text-align: center;
 }
+.footer_rel{
+    margin-top: 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    background-color: rgb(0, 106, 226);
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+}
+.some_things{
+    width: 30%;
+    font-size: 30px;
+    display: flex;
+    flex-direction: row;
+}
+.some_things > a{
+    color: rgb(0, 0, 0);
+}
+.copyright{
+    width: 70%;
+    font-size: 35px;
+    color: black;
+}
