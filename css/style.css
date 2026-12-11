@@ -10,12 +10,12 @@
     padding: 25px;
 }
 .d_text_m{
-    width: 60%;
+    width: 70%;
     font-size: 35px;
     color: black;
 }
 .f_b{
-    width: 40%;
+    width: 30%;
     font-size: 30px;
     display: flex;
     flex-direction: row;
