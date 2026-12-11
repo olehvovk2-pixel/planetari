@@ -1,0 +1,28 @@
+.footer{
+    margin-top: 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    background-color: rgb(2, 23, 114);
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+}
+.d_text_m{
+    width: 60%;
+    font-size: 35px;
+    color: black;
+}
+.f_b{
+    width: 40%;
+    font-size: 30px;
+    display: flex;
+    flex-direction: row;
+}
+.f_b > a{
+    color: rgb(0, 0, 0);
+}
+body{
+    background-color: rgb(17, 53, 151);
+}
